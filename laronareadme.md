@@ -1,3 +1,46 @@
+Appendix  1:  Assignment  submission  Cover  Sheet
+
+ASSIGNMENT  SUBMISSION  COVER  SHEET
+STUDENT  ID
+                                        	
+
+
+
+STUDENT  NAMES	
+
+                                                                                                      	
+
+STUDENT  EMAIL	
+
+	
+
+COHORT                                                	
+
+	
+
+ASSIGNMENT  TITLE:    Introctudion to python programming              	
+
+	
+
+DATE  OF  	
+
+SUBMISSION  	22/10/26
+
+PROGRAMME  OF  
+STUDY               Business intelligence Data Analytics
+	
+YEAR  OF  STUDY    2
+	
+
+Appendix  2  :  INTELLECTUAL  PROPERTY  STATEMENT
+
+By  checking  the  box  below,  I  certify  that  this  assignment  is  my  own  work  and  is  free  from  plagiarism.  I  understand  that  the  assignment  may  be  checked  for  plagiarism  by  electronic  or  other  means  and  may  be  transferred  and  stored  in  a  database  for  the  purposes  of  data-matching  to  help  detect  plagiarism.  The  assignment  has  not  previously  been  submitted  for  assessment  in  any  other  unit  or  to  any  other  institution.  I
+have  read  and  understood  the  Botswana  School  of  Business  Sciences    plagiarism  guidelines  policy.
+☐  Agree                                                                                              Signature……Lmoampe……………………………….
+                                                                                                             Date22/10/2026………………………………………….
+
+
+
 # SECTION A: BASIC GRADING SYSTEM
 
 # Ask for the number of students
